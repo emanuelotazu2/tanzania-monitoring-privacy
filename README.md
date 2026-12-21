@@ -59,4 +59,4 @@ python3 tools/i18n_extract.py && python3 tools/i18n_translations.py && python3 t
 
 ## Publicación
 
-Cloudflare Workers con assets estáticos (`wrangler.jsonc`), como los otros proyectos del portfolio: cada push a `main` publica `site/` tal cual, sin build. Faltan el dominio `tanzania.emanuelotazu.com` y el token de Cloudflare Web Analytics.
+Cloudflare Workers con assets estáticos (`wrangler.jsonc`), como los otros proyectos del portfolio: cada push a `main` publica `site/` tal cual, sin build. El dominio es `tanzania.emanuelotazu.com`, con Cloudflare Web Analytics (sin cookies).
