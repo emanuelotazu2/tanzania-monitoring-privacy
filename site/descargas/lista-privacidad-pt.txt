@@ -1,0 +1,24 @@
+Lista de verificação: antes de coletar dados demográficos
+=========================================================
+
+[ ] 1. Para quê e com quanto detalhe. Defina para que serve cada dado e em que nível ele é necessário: país, região ou cidade? Idade exata ou por faixas?
+
+[ ] 2. Revise os cruzamentos. Quanto mais os dados são desagregados (por idade, cidade e condição, por exemplo), mais fácil é reconhecer alguém por uma combinação pouco comum.
+
+[ ] 3. Escolha como coletar. Um formulário por organização, em que cada uma protege os dados antes de enviá-los, ou um só com seções, que junta tudo em uma base desde o início, mas recebe dados que identificam as pessoas.
+
+[ ] 4. Generalize quando o total bastar. Enviar “X % das pessoas atendidas…” em vez de casos individuais.
+
+[ ] 5. Pseudonimize quando forem necessários registros individuais. Um código aleatório no lugar do nome; os dados sensíveis podem ir em uma planilha separada.
+
+[ ] 6. Decida o que se publica. Resultados agregados, nunca combinações que deixem ver uma pessoa.
+
+[ ] 7. Guarde e elimine com um plano. Onde se guarda com segurança a informação que identifica, e quando e como ela é eliminada.
+
+[ ] 8. Consulte a lei e um profissional. Cada país tem o seu marco legal; na Tanzânia, a Lei de Proteção de Dados Pessoais nº 11 de 2022. Vale consultar um profissional local.
+
+[ ] 9. Faça o formulário acessível. Evite seletores de data e listas suspensas, que atrapalham quem usa leitor de tela; prefira campos de texto simples.
+
+É um guia para começar, não assessoria jurídica: vale revisá-lo com um profissional.
+
+Modelo genérico de Emanuel Otazu, a partir do seu estudo de caso “Medir sem expor ninguém: uma experiência na Tanzânia”: https://tanzania.emanuelotazu.com/?desde=pt

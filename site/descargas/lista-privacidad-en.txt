@@ -1,0 +1,24 @@
+Checklist: before collecting demographic data
+=============================================
+
+[ ] 1. What for, and in how much detail. Define what each data point is for and at what level it is needed: country, region or city? Exact age or age groups?
+
+[ ] 2. Check the cross-tabs. The more the data are broken down (by age, city and condition, for example), the easier it is to recognize someone by an unusual combination.
+
+[ ] 3. Choose how to collect. One form per organization, where each one protects the data before sending them, or a single form with sections, which puts everything in one dataset from the start but receives data that identify people.
+
+[ ] 4. Generalize when the total is enough. Send “X% of the people we serve…” instead of individual cases.
+
+[ ] 5. Pseudonymize when individual records are needed. A random code instead of the name; the sensitive data can go in a separate spreadsheet.
+
+[ ] 6. Decide what is published. Aggregate results, never combinations that reveal a person.
+
+[ ] 7. Store and dispose with a plan. Where identifying information is stored securely, and when and how it is deleted.
+
+[ ] 8. Check the law and ask. Every country has its own legal framework; in Tanzania, the Personal Data Protection Act No. 11 of 2022. It is worth consulting a local professional.
+
+[ ] 9. Make the form accessible. Avoid date pickers and drop-down lists, which get in the way of screen reader users; prefer plain text fields.
+
+This is a starting point, not legal advice: it is worth reviewing with a professional.
+
+Generic template by Emanuel Otazu, from his case study “Measuring without exposing anyone: lessons from Tanzania”: https://tanzania.emanuelotazu.com/?desde=en
